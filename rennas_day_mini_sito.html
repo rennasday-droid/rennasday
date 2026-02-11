@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>Renna’s Day</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', Arial, sans-serif;
+      background: linear-gradient(180deg, #f8fafc, #e2e8f0);
+      color: #1e293b;
+    }
+    header {
+      background: linear-gradient(135deg, #22c55e, #16a34a);
+      color: white;
+      padding: 50px 16px;
+      text-align: center;
+    }
+    header h1 {
+      font-size: 2.2rem;
+      margin-bottom: 8px;
+    }
+    header p {
+      font-size: 1rem;
+      opacity: 0.95;
+    }
+    section {
+      padding: 24px 16px;
+    }
+    .card {
+      background: white;
+      border-radius: 22px;
+      padding: 24px;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+      margin-bottom: 20px;
+    }
+    .countdown {
+      display: flex;
+      justify-content: space-between;
+      text-align: center;
+      margin-top: 16px;
+    }
+    .time {
+      background: #f1f5f9;
+      border-radius: 16px;
+      padding: 14px 8px;
+      width: 22%;
+    }
+    .time h2 {
+      margin: 0;
+      font-size: 1.4rem;
+      color: #16a34a;
+    }
+    .time span {
+      font-size: 0.75rem;
+    }
+    label {
+      font-weight: 600;
+      font-size: 0.9rem;
+    }
+    input, select {
+      width: 100%;
+      padding: 12px;
+      margin-top: 6px;
+      margin-bottom: 14px;
+      border-radius: 12px;
+      border: 1px solid #cbd5f5;
+      font-size: 1rem;
+    }
+    button {
+      width: 100%;
+      background: #22c55e;
+      color: white;
+      padding: 14px;
+      border: none;
+      border-radius: 999px;
+      font-size: 1rem;
+      font-weight: 600;
+    }
+    footer {
+      text-align: center;
+      padding: 20px 16px;
+      font-size: 0.85rem;
+      color: #475569;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>🎉 Renna’s Day 🎉</h1>
+  <p>Una giornata speciale per tutta la famiglia</p>
+</header>
+
+<section>
+  <div class="card">
+    <h2>📅 Quando</h2>
+    <p><strong>12 settembre 2026</strong></p>
+    <div class="countdown">
+      <div class="time"><h2 id="days">0</h2><span>Giorni</span></div>
+      <div class="time"><h2 id="hours">0</h2><span>Ore</span></div>
+      <div class="time"><h2 id="minutes">0</h2><span>Min</span></div>
+      <div class="time"><h2 id="seconds">0</h2><span>Sec</span></div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="card">
+    <h2>❤️ I nostri nonni</h2>
+    <p>Il Renna’s Day nasce anche grazie a loro, alle radici della nostra famiglia.</p>
+    <img src="nonni.jpg" alt="I nonni Renna" style="width:100%; border-radius:18px; margin-top:12px;" />
+    <p style="font-size:0.85rem; color:#475569; margin-top:8px;">Una foto che racconta chi siamo ❤️</p>
+  </div>
+</section>
+
+<section>
+  <div class="card">
+    <h2>📍 Dove</h2>
+    <p><strong>Oratorio di Malgesso</strong></p>
+    <p>Un luogo perfetto per stare insieme, grandi e piccoli.</p>
+  </div>
+</section>
+
+<section>
+  <div class="card">
+    <h2>📸 Renna’s Day 2025</h2>
+    <p>Alcuni ricordi della scorsa edizione ❤️</p>
+    <div style="display:grid; grid-template-columns:repeat(2,1fr); gap:10px; margin-top:12px;">
+      <img src="2025-1.jpg" style="width:100%; border-radius:14px;" />
+      <img src="2025-2.jpg" style="width:100%; border-radius:14px;" />
+      <img src="2025-3.jpg" style="width:100%; border-radius:14px;" />
+      <img src="2025-4.jpg" style="width:100%; border-radius:14px;" />
+    </div>
+    <a href="https://drive.google.com/drive/folders/1b0lHD7dtFqek15hT5TNBXe5YW8YSz4u2?usp=drive_link" target="_blank" style="display:block; text-align:center; background:#e2e8f0; color:#1e293b; padding:14px; border-radius:999px; font-weight:600; text-decoration:none; margin-top:14px;">👀 Guarda tutte le foto 2025</a>
+    <a href="https://drive.google.com/drive/folders/1b0lHD7dtFqek15hT5TNBXe5YW8YSz4u2?usp=drive_link" target="_blank" style="display:block; text-align:center; background:#22c55e; color:white; padding:14px; border-radius:999px; font-weight:600; text-decoration:none; margin-top:10px;">📤 Aggiungi le tue foto 2025</a>
+  </div>
+</section>
+
+<section>
+  <div class="card">
+    <h2>📤 Renna’s Day 2026 – Condividi le foto</h2>
+    <p>Dopo la festa, carica qui le tue foto per condividerle con tutta la famiglia.</p>
+    <a href="https://drive.google.com/drive/folders/1jNFTGDluC92-akge0f9XaKKa3AD3qQjV?usp=drive_link" target="_blank" style="display:block; text-align:center; background:#22c55e; color:white; padding:14px; border-radius:999px; font-weight:600; text-decoration:none; margin-top:12px;">📤 Carica le tue foto 2026</a>
+    <a href="https://drive.google.com/drive/folders/1jNFTGDluC92-akge0f9XaKKa3AD3qQjV?usp=drive_link" target="_blank" style="display:block; text-align:center; background:#e2e8f0; color:#1e293b; padding:14px; border-radius:999px; font-weight:600; text-decoration:none; margin-top:10px;">👀 Guarda tutte le foto 2026</a>
+    <p style="font-size:0.8rem; color:#475569; margin-top:10px;">Account dedicato: <strong>rennasday@gmail.com</strong></p>
+  </div>
+</section>
+
+<section>
+  <div class="card">
+    <h2>✅ Conferma la tua presenza</h2>
+    <form>
+      <label>Nome e cognome</label>
+      <input type="text" placeholder="Il tuo nome" />
+
+      <label>Parteciperai?</label>
+      <select>
+        <option>Sì, ci saremo 🎉</option>
+        <option>No, purtroppo no 😔</option>
+      </select>
+
+      <label>Numero adulti</label>
+      <input type="number" min="0" placeholder="0" />
+
+      <label>Numero bambini</label>
+      <input type="number" min="0" placeholder="0" />
+
+      <button type="submit">Invia conferma</button>
+    </form>
+  </div>
+</section>
+
+<footer>
+  <p>Renna’s Day ❤️ Una famiglia, un cuore solo</p>
+</footer>
+
+<script>
+  const eventDate = new Date('September 12, 2026 00:00:00').getTime();
+  setInterval(() => {
+    const now = new Date().getTime();
+    const distance = eventDate - now;
+    document.getElementById('days').innerText = Math.floor(distance / (1000 * 60 * 60 * 24));
+    document.getElementById('hours').innerText = Math.floor((distance % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+    document.getElementById('minutes').innerText = Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60));
+    document.getElementById('seconds').innerText = Math.floor((distance % (1000 * 60)) / 1000);
+  }, 1000);
+</script>
+
+</body>
+</html>
